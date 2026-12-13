@@ -3,39 +3,40 @@
   <img alt="Shaktisinh Chavda. I build AI that listens, acts, and gets measured." src="./assets/header-light.svg" width="100%">
 </picture>
 
-```text
-span.00  boot      AI Product Engineer @ SaarthiOS, Ahmedabad
-span.01  act       building Right Hand, an AI chief of staff for executives
-span.02  train     GRPO on a 0.5B model, one 4 GB GPU
-span.03  ship      voice agents, agentic enterprise software, RAG with citations
-span.04  measure   benchmark tasks for frontier models
-```
+**Now:** building **Right Hand** at **SaarthiOS**, an AI chief of staff that reads a company's email and hands executives only the decisions that need them.<br>
+**Before:** Hindi, English and Hinglish sales voice agents at SalesAgents AI, and frontier-model benchmark tasks at Ambiguity Labs.
 
-### Now
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**AI Product Engineer at SaarthiOS**, building **Right Hand**: an AI chief of staff that turns a company's mailboxes into a working desk. I built its agentic RAG with checked citations, the AI co-workers that form from each desk's own tasks, and its next-move writer.
+**[browser-agent-rl](https://github.com/Shaktisinhchavda/browser-agent-rl)**<br>
+A 0.5B model learns to use a live web page. SFT then GRPO, on **one 4 GB GPU**.
 
-Before that: multilingual sales voice agents at **SalesAgents AI** and benchmark tasks for frontier models at **Ambiguity Labs**. Final-year B.Tech in AI & ML at L.D. College of Engineering.
+</td>
+<td width="50%" valign="top">
 
-### Selected builds
+**[webmorph](https://github.com/Shaktisinhchavda/webmorph)**<br>
+Click any element on a live site, say the change. The LLM returns a **JSON patch**, never HTML.
 
-| | What it is | The decision that made it work |
-|---|---|---|
-| **[browser-agent-rl](https://github.com/Shaktisinhchavda/browser-agent-rl)** | Qwen2.5-0.5B learns to operate a live web page with SFT, then GRPO, on a single 4 GB GPU | A reward ladder (format, valid action, winning click) gives GRPO signal before the policy has ever succeeded |
-| **[webmorph](https://github.com/Shaktisinhchavda/webmorph)** | Click any element on any site, say what to change, watch it change | The model never rewrites HTML. It returns a small JSON patch, so nothing breaks and edits stay cheap |
-| **[VizDataAI](https://github.com/Shaktisinhchavda/VizDataAI)** | A spreadsheet you talk to, on a local 7B model | Writes and reads are split across two agents, so asking a question can never change your data |
-| **[Reverse-repo](https://github.com/Shaktisinhchavda/Reverse-repo)** | Paste a GitHub URL, get the spec you would hand an AI to rebuild it | Deterministic heuristics read the structure first, the LLM only sees a compact summary |
-| **[memory-mcp](https://github.com/Shaktisinhchavda/memory-mcp)** | Local-first MCP server for your notes, files and code activity | Semantic search plus a knowledge graph, exposed to any agent over MCP |
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### Tools
+**[memory-mcp](https://github.com/Shaktisinhchavda/memory-mcp)**<br>
+Local-first **MCP** memory for agents: semantic search plus a knowledge graph over your notes and code.
 
-```text
-models   PyTorch  TRL  LoRA/QLoRA  GRPO  SFT  Transformers  TensorFlow
-agents   LangGraph  LangChain  CrewAI  Google ADK  MCP  RAG  evals
-voice    STT  VAD  turn-taking  TTS  prompt nodes  post-call analysis
-ship     Python  TypeScript  FastAPI  Next.js  Playwright  Docker  Postgres  Ollama
-```
+</td>
+<td width="50%" valign="top">
 
-### Reach me
+**[VizDataAI](https://github.com/Shaktisinhchavda/VizDataAI)**<br>
+Talk to a spreadsheet on a **local 7B model**. One agent edits, another only reads a copy.
 
-[shaktisinh.engineer](https://www.shaktisinh.engineer) &nbsp;/&nbsp; [LinkedIn](https://www.linkedin.com/in/connectshaktisinh/) &nbsp;/&nbsp; [connectshaktisinh@gmail.com](mailto:connectshaktisinh@gmail.com)
+</td>
+</tr>
+</table>
+
+`Python` `TypeScript` `PyTorch` `TRL` `GRPO` `LangGraph` `CrewAI` `MCP` `FastAPI` `pgvector` `Next.js`
+
+[**shaktisinh.engineer**](https://www.shaktisinh.engineer) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/connectshaktisinh/) &nbsp;·&nbsp; [Resume](https://www.shaktisinh.engineer/Shaktisinh_Chavda_Resume.pdf) &nbsp;·&nbsp; [connectshaktisinh@gmail.com](mailto:connectshaktisinh@gmail.com)

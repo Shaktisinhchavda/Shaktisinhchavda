@@ -1,67 +1,41 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img alt="Shaktisinh Chavda. I build AI that listens, acts, and gets measured." src="./assets/header-light.svg" width="100%">
+</picture>
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=FF2E97&center=true&vCenter=true&random=false&width=600&lines=AI+isn%27t+the+destination%2C+Autonomy+is%21;LLM+Fine-Tuning+%7C+RL+Agents+%7C+Multi-Agent+Systems;Building+Production-Grade+AI+Systems" alt="tagline" />
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-shakti.engineer-7d6b8f?style=flat-square&logo=googlechrome&logoColor=white)](https://shakti.engineer)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-connectshaktisinh-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/connectshaktisinh/)
-[![Email](https://img.shields.io/badge/Email-connectshaktisinh%40gmail.com-d6aebb?style=flat-square&logo=gmail&logoColor=white)](mailto:connectshaktisinh@gmail.com)
-
-</div>
-
-```
-┌────────────────────────────────────────────────────────────────────────────────┐
-│                                                                                │
-│  ▸ ROLE       AI/ML Engineer                                                   │
-│  ▸ FOCUS      Building Agentic Systems • RAG • Scalable LLMs                   │          
-│  ▸ EDUCATION  B.Tech AI & ML — LD College of Engineering                       │
-│                                                                                │
-│  ▸ PROJECTS                                                                    │
-│    ├── Browser Control Agent   ░  RL-based autonomous web navigation (100%)    │
-│    ├── WebMorph AI             ░  AI visual web editor with Gemini + Ollama    │
-│    ├── VizDataAI               ░  Multi-agent data analytics with LangChain    │
-│    └── Deepfake Detection      ░  Cross-domain adversarial media detection     │
-│                                                                                │
-└────────────────────────────────────────────────────────────────────────────────┘
+```text
+span.00  boot      AI Product Engineer @ SaarthiOS, Ahmedabad
+span.01  act       building Right Hand, an AI chief of staff for executives
+span.02  train     GRPO on a 0.5B model, one 4 GB GPU
+span.03  ship      voice agents, agentic enterprise software, RAG with citations
+span.04  measure   benchmark tasks for frontier models
 ```
 
-<div align="center">
+### Now
 
-[see all repos →](https://github.com/Shaktisinhchavda?tab=repositories)
+**AI Product Engineer at SaarthiOS**, building **Right Hand**: an AI chief of staff that turns a company's mailboxes into a working desk. I built its agentic RAG with checked citations, the AI co-workers that form from each desk's own tasks, and its next-move writer.
 
-</div>
+Before that: multilingual sales voice agents at **SalesAgents AI** and benchmark tasks for frontier models at **Ambiguity Labs**. Final-year B.Tech in AI & ML at L.D. College of Engineering.
 
----
+### Selected builds
 
-###  Tech Stack
+| | What it is | The decision that made it work |
+|---|---|---|
+| **[browser-agent-rl](https://github.com/Shaktisinhchavda/browser-agent-rl)** | Qwen2.5-0.5B learns to operate a live web page with SFT, then GRPO, on a single 4 GB GPU | A reward ladder (format, valid action, winning click) gives GRPO signal before the policy has ever succeeded |
+| **[webmorph](https://github.com/Shaktisinhchavda/webmorph)** | Click any element on any site, say what to change, watch it change | The model never rewrites HTML. It returns a small JSON patch, so nothing breaks and edits stay cheap |
+| **[VizDataAI](https://github.com/Shaktisinhchavda/VizDataAI)** | A spreadsheet you talk to, on a local 7B model | Writes and reads are split across two agents, so asking a question can never change your data |
+| **[Reverse-repo](https://github.com/Shaktisinhchavda/Reverse-repo)** | Paste a GitHub URL, get the spec you would hand an AI to rebuild it | Deterministic heuristics read the structure first, the LLM only sees a compact summary |
+| **[memory-mcp](https://github.com/Shaktisinhchavda/memory-mcp)** | Local-first MCP server for your notes, files and code activity | Semantic search plus a knowledge graph, exposed to any agent over MCP |
 
-<div align="center">
+### Tools
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,fastapi,flask,docker,git,github,postgres,nextjs,js,html,css&theme=dark&perline=13" />
+```text
+models   PyTorch  TRL  LoRA/QLoRA  GRPO  SFT  Transformers  TensorFlow
+agents   LangGraph  LangChain  CrewAI  Google ADK  MCP  RAG  evals
+voice    STT  VAD  turn-taking  TTS  prompt nodes  post-call analysis
+ship     Python  TypeScript  FastAPI  Next.js  Playwright  Docker  Postgres  Ollama
+```
 
-</div>
+### Reach me
 
-<div align="center">
-
-`LangChain` `LangGraph` `RAG` `LoRA` `QLoRA` `GRPO` `HuggingFace` `CrewAI` `Playwright` `Ollama` `ChromaDB` `FAISS` `OpenCV` `scikit-learn`
-
-</div>
-
----
-
-
-### <img src="https://media.giphy.com/media/cj87CxfRtrUifF3Igd/giphy.gif" width="25"> GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=Shaktisinhchavda&hide_border=true&background=0D1117&ring=a89fbf&fire=d6aebb&currStreakLabel=d6aebb&sideLabels=a89fbf&currStreakNum=a89fbf&sideNums=d6aebb&dates=555555&stroke=1a1a2e" height="180" />
-
-</div>
-
----
-
-<div align="center">
-
-*Building intelligent systems with purpose — always learning, always shipping.*
-
-</div>
+[shaktisinh.engineer](https://www.shaktisinh.engineer) &nbsp;/&nbsp; [LinkedIn](https://www.linkedin.com/in/connectshaktisinh/) &nbsp;/&nbsp; [connectshaktisinh@gmail.com](mailto:connectshaktisinh@gmail.com)
